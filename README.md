@@ -17,5 +17,23 @@ Built at Hassan II University (Casablanca) — awarded **Best MasterMind Game**.
 ## Project Structure
 ```text
 MasterMind-Game/
-├── MasterMind/        # source code and launch scripts
-└── README.md
+├── README.md
+└── MasterMind/
+    ├── MasterMind.xcodeproj/          # Xcode project
+    ├── mastermind_scores.txt
+    └── MasterMind/                    # Main project folder
+        ├── Makefile                   # SDL build (macOS/Homebrew paths)
+        ├── build_macos.sh             # macOS build helper script
+        ├── src/                       # Core game logic (console + shared modules)
+        │   ├── main.c
+        │   ├── joueur.c / joueur.h
+        │   ├── robot.c  / robot.h
+        │   ├── joker.c  / joker.h
+        │   └── score.c  / score.h
+        ├── sdl/                       # SDL2 graphical version
+        │   └── mastermind_sdl.c
+        ├── assets/
+        │   └── fonts/
+        ├── data/
+        ├── main                       # Prebuilt binary (may be macOS-only)
+        └── mastermind_sdl             # Prebuilt binary (may be macOS-only)
