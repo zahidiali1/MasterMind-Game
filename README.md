@@ -1,4 +1,21 @@
-# MasterMind-Game
-This game is created using C and SDL2. It gained The Best MasterMind Game in the University of Hassan 2 in Casablanca.
+# MasterMind Game
 
-To run the game, you can either launch it using /MasterMind/main.sh file for a terminal game or using /MasterMind/mastermind_sdl.sh file for a UI game.
+A MasterMind game implemented in **C** with **SDL2**, featuring both a **terminal** version and a **graphical (UI)** version.  
+Built at Hassan II University (Casablanca) — awarded **Best MasterMind Game**.
+
+## Features
+- Classic MasterMind gameplay (code-breaking with feedback)
+- Two playable modes:
+  - **Terminal version**
+  - **SDL2 graphical version**
+- Game logic implemented in C
+
+## Tech Stack
+- C
+- SDL2
+
+## Project Structure
+```text
+MasterMind-Game/
+├── MasterMind/        # source code and launch scripts
+└── README.md
